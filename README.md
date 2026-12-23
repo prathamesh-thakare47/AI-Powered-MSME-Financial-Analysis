@@ -45,8 +45,15 @@ The dataset contains 500 financial transactions with details such as:
 - `SQL/` – SQL queries
 - `Power BI/` – Power BI dashboard
 
+## Key Insights
+- Expenses are higher than income, resulting in a net loss of ₹42,134.
+- Marketing is the largest expense category (about ₹6.24 lakh, 24.4%).
+- Pending transactions (income and expense combined) are 53.8% of the total amount.
+- Suggestion: Reducing marketing spend by 10% (about ₹62,000) could cover the loss, if income stays the same.
+
 ## Note
 This project uses a sample dataset for learning and analytical purposes. Anomaly detection identifies unusual transactions and does not confirm fraud.
+
 
 ## Dashboard
 
