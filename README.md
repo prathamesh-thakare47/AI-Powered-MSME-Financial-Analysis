@@ -1,4 +1,4 @@
-# AI-Powered MSME Financial Intelligence & Cash Flow Prediction System
+# AI-Powered MSME Financial Intelligence & Income Prediction System
 
 ## Project Overview
 This project analyzes financial transactions of Micro, Small, and Medium Enterprises (MSMEs) to understand income, expenses, payment status, and cash flow patterns. It uses Python, SQL, and Power BI for financial data analysis and visualization.
