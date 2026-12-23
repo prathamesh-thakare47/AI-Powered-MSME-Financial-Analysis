@@ -47,3 +47,14 @@ The dataset contains 500 financial transactions with details such as:
 
 ## Note
 This project uses a sample dataset for learning and analytical purposes. Anomaly detection identifies unusual transactions and does not confirm fraud.
+
+## Dashboard
+
+### Financial Overview
+![Financial Overview](Financial_Overview.png)
+
+### Income and Expense Analysis
+![Income and Expense Analysis](Income_Expense_Analysis.png)
+
+### Payment Status Analysis
+![Payment Status Analysis](Payment_Status_Analysis.png)
