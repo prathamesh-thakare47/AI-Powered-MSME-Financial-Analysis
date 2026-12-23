@@ -58,3 +58,8 @@ This project uses a sample dataset for learning and analytical purposes. Anomaly
 
 ### Payment Status Analysis
 ![Payment Status Analysis](Payment_Status_Analysis.png)
+
+- `Financial_Analysis.ipynb` – Python analysis notebook
+- `MSME_Financial_Analysis_Final.csv` – Financial dataset
+- `MSME_Financial_Analysis.sql` – SQL queries
+- `AI_Powered_MSME_Financial_Intelligence_Dashboard.pbix` – Power BI dashboard
