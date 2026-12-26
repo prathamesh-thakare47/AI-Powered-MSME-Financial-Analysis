@@ -140,7 +140,7 @@
       <span class="badge">500 Transactions Analyzed</span>
     </header>
 
-    <div id="status">Loading live dataset from Dataset/MSME_Financial_Analysis_Final.csv...</div>
+    <div id="status">Loading live dataset from MSME_Financial_Analysis_Final.csv...</div>
 
     <section class="kpi-grid">
       <div class="card">
@@ -209,17 +209,17 @@
     <section class="screenshots-grid">
       <div class="card screenshot-card">
         <h2>Financial Overview (Power BI)</h2>
-        <img src="Screenshots/Financial_Overview.png" alt="Financial Overview Dashboard" />
+        <img src="Financial_Overview.png" alt="Financial Overview Dashboard" />
         <p>Overall income, expenses, and cash flow summary from the Power BI report.</p>
       </div>
       <div class="card screenshot-card">
         <h2>Income &amp; Expense Analysis (Power BI)</h2>
-        <img src="Screenshots/Income_Expense_Analysis.png" alt="Income and Expense Analysis" />
+        <img src="Income_Expense_Analysis.png" alt="Income and Expense Analysis" />
         <p>Category and monthly breakdown of MSME income vs expenses.</p>
       </div>
       <div class="card screenshot-card">
         <h2>Payment Status Analysis (Power BI)</h2>
-        <img src="Screenshots/Payment_Status_Analysis.png" alt="Payment Status Analysis" />
+        <img src="Payment_Status_Analysis.png" alt="Payment Status Analysis" />
         <p>Distribution of paid and pending transactions across payment methods.</p>
       </div>
     </section>
@@ -286,7 +286,7 @@
       netEl.className = "kpi-value " + (net >= 0 ? "text-green" : "text-red");
       document.getElementById("kpi-anomalies").textContent = anomalyCount;
       document.getElementById("status").textContent =
-        `Loaded ${rows.length} transactions successfully from Dataset/MSME_Financial_Analysis_Final.csv.`;
+        `Loaded ${rows.length} transactions successfully from MSME_Financial_Analysis_Final.csv.`;
 
       const months = Array.from(new Set([...Object.keys(monthlyIncome), ...Object.keys(monthlyExpense)]))
         .map(Number).sort((a, b) => a - b);
@@ -364,7 +364,7 @@
       `).join("");
     }
 
-    fetch("Dataset/MSME_Financial_Analysis_Final.csv")
+    fetch("MSME_Financial_Analysis_Final.csv")
       .then((res) => res.text())
       .then((text) => renderCharts(parseCSV(text)))
       .catch(() => {
