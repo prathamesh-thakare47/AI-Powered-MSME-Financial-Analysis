@@ -137,7 +137,13 @@
         <h1>AI-Powered MSME Financial Intelligence & Cash Flow Dashboard</h1>
         <p>Interactive web dashboard powered by Python, SQL, Power BI &amp; Isolation Forest anomaly detection</p>
       </div>
-      <span class="badge">500 Transactions Analyzed</span>
+      <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+        <label style="background:#3b82f6; color:#fff; padding:7px 14px; border-radius:8px; font-size:0.82rem; font-weight:600; cursor:pointer;">
+          Upload CSV
+          <input type="file" id="csvUpload" accept=".csv" style="display:none;" />
+        </label>
+        <span class="badge">500 Transactions Analyzed</span>
+      </div>
     </header>
 
     <div id="status">Loading live dataset from MSME_Financial_Analysis_Final.csv...</div>
@@ -371,6 +377,19 @@
         document.getElementById("status").textContent =
           "Showing summary KPIs. Deploy to Vercel or run a local server to load live CSV charts.";
       });
+
+    document.getElementById("csvUpload").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const rows = parseCSV(ev.target.result);
+        renderCharts(rows);
+        document.getElementById("status").textContent =
+          `Loaded ${rows.length} transactions dynamically from "${file.name}".`;
+      };
+      reader.readAsText(file);
+    });
   </script>
 </body>
 </html>
